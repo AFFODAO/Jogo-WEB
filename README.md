@@ -53,3 +53,6 @@ Em dispositivos com tela sensível ao toque, use os botões exibidos na interfac
 - `tests/`: verificações e materiais de revisão do projeto.
 
 Para detalhes de arquitetura e desenvolvimento, consulte [docs/architecture.md](docs/architecture.md), [docs/art-direction.md](docs/art-direction.md) e [tests/README.md](tests/README.md).
+
+## Video
+https://drive.google.com/file/d/1KQb1DFj_VSh2LyKbBUC-1ib-WKvq_eE_/view?usp=drive_link
