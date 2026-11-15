@@ -55,4 +55,4 @@ Em dispositivos com tela sensível ao toque, use os botões exibidos na interfac
 Para detalhes de arquitetura e desenvolvimento, consulte [docs/architecture.md](docs/architecture.md), [docs/art-direction.md](docs/art-direction.md) e [tests/README.md](tests/README.md).
 
 ## Video
-https://drive.google.com/file/d/1KQb1DFj_VSh2LyKbBUC-1ib-WKvq_eE_/view?usp=drive_link
+https://drive.google.com/file/d/14Yc2Vct2xC74jbfyGW_57eFnA__g2v1K/view?usp=sharing
